@@ -1,0 +1,22 @@
+{
+  "name": "personal-finance-tracker-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Basic Node.js backend for Personal Finance Tracker",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon --quiet src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
